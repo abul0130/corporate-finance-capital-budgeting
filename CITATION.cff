@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Capital Budgeting: Earth Mover Investment — Group Assignment (BFC2123 Corporate Finance)"
+message: "If you use this assignment, please cite it as below."
+type: report
+authors:
+  - family-names: Hosen
+    given-names: Abul
+    orcid: https://orcid.org/0009-0008-4987-6077
+    affiliation: Albukhary International University
+  - family-names: Mohamad Isa
+    given-names: Nurfatehah binti
+    affiliation: Albukhary International University
+  - family-names: Omar
+    given-names: Nursyuhaidah binti
+    affiliation: Albukhary International University
+  - family-names: Mohd Nasir
+    given-names: Nurasyiqin Syamimi binti
+    affiliation: Albukhary International University
+license: CC-BY-4.0
